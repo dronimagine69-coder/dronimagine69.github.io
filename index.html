@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="DRONIMAGINE — Photos et vidéos aériennes 4K dans les Monts du Lyonnais et alentours. Réservez votre session dès maintenant !" />
+  <meta name="theme-color" content="#0A1C47" />
+  <title>DRONIMAGINE - Vivez la Vue d'en Haut !</title>
+
+  <!-- Preconnect & Inter font -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (CDN, ok pour site statique) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            'd-blue': '#0A1C47',
+            'd-sky': '#0E7490',
+            'd-orange': '#FF7F50',
+          },
+          animation: { 'fly-in': 'flyIn 1.5s ease-out forwards' },
+          keyframes: {
+            flyIn: {
+              '0%': { transform: 'translateY(50px)', opacity: '0' },
+              '100%': { transform: 'translateY(0)', opacity: '1' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema.org LocalBusiness (JSON-LD) updated for GitHub Pages URL -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "DRONIMAGINE",
+    "description": "Photos et vidéos aériennes 4K dans les Monts du Lyonnais et alentours.",
+    "url": "https://dronimagine69.github.io",
+    "telephone": "+33647611780",
+    "email": "dronimagine69@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Monts du Lyonnais",
+      "addressRegion": "Auvergne-Rhône-Alpes",
+      "addressCountry": "FR"
+    },
+    "openingHours": "Mo-Su 08:00-20:00",
+    "sameAs": [
+      "https://www.instagram.com/dronimagine69"
+    ],
+    "image": "https://placehold.co/1200x800/1C315E/FFFFFF?text=Photo+Aérienne+Spectaculaire"
+  }
+  </script>
+
+  <style>
+    .hero-background {
+      background: linear-gradient(180deg, rgba(10, 28, 71, 0.7) 0%, rgba(10, 28, 71, 0.9) 100%),
+                  url('https://placehold.co/1200x800/1C315E/FFFFFF?text=Photo+Aérienne+Spectaculaire') no-repeat center center;
+      background-size: cover;
+    }
+
+    .pack-item li {
+      position: relative;
+      padding-left: 1.6rem;
+      margin-bottom: 0.5rem;
+    }
+    .pack-item li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #FF7F50;
+      font-weight: 700;
+    }
+
+    footer a { text-underline-offset: 3px; }
+
+    .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    .input-error { border-color: #FF7F50; box-shadow: 0 0 0 3px rgba(255,127,80,0.08); }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans text-d-blue min-h-screen">
+
+  <header class="hero-background text-white h-[60vh] md:h-[75vh] flex items-center justify-center text-center shadow-lg" role="banner" aria-label="Bannière principale">
+    <div class="p-4 sm:p-8 max-w-4xl animate-fly-in">
+      <h1 class="text-5xl sm:text-7xl font-extrabold mb-2 leading-tight">DRONIMAGINE</h1>
+      <h2 class="text-2xl sm:text-4xl font-light tracking-wider text-d-orange">VIVEZ LA VUE D'EN HAUT !</h2>
+      <p class="text-lg mt-4 font-semibold">Photo et vidéo aériennes pour tous vos projets !</p>
+
+      <div class="mt-4 flex justify-center" aria-hidden="true">
+        <i data-lucide="drone" class="w-10 h-10 sm:w-12 sm:h-12 text-d-orange drop-shadow-lg"></i>
+      </div>
+
+      <p class="sr-only">Photo aérienne spectaculaire en arrière-plan, dégradé bleu nuit.</p>
+    </div>
+  </header>
+
+  <main class="container mx-auto p-4 sm:p-8" role="main">
+    <section class="my-12" aria-labelledby="packs-title">
+      <h3 id="packs-title" class="text-3xl font-bold text-center mb-8 border-b-2 border-d-sky/50 pb-3">NOS OFFRES PACKAGÉES</h3>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <article class="bg-white p-6 rounded-xl shadow-2xl border-t-8 border-d-sky" aria-labelledby="pack-event">
+          <h4 id="pack-event" class="text-2xl font-extrabold mb-4 text-d-blue border-b pb-2">PACK ÉVÉNEMENT</h4>
+          <ul class="text-gray-700 text-base pack-item">
+            <li>Fête de village, événement, concert, etc.</li>
+            <li>1h30 de vol (durée totale)</li>
+            <li>Pack photos 4K inclus</li>
+            <li>Clip vidéo monté inclus</li>
+          </ul>
+        </article>
+
+        <article class="bg-white p-6 rounded-xl shadow-2xl border-t-8 border-d-sky" aria-labelledby="pack-immo">
+          <h4 id="pack-immo" class="text-2xl font-extrabold mb-4 text-d-blue border-b pb-2">PACK IMMOBILIER</h4>
+          <ul class="text-gray-700 text-base pack-item">
+            <li>Pack photos aériennes de votre bien</li>
+            <li>Valorisation de maisons, terrains, immeubles</li>
+            <li>Vue 360° et localisation</li>
+            <li>Mini-vidéo de présentation</li>
+          </ul>
+        </article>
+
+        <article class="bg-white p-6 rounded-xl shadow-2xl border-t-8 border-d-sky" aria-labelledby="pack-surmesure">
+          <h4 id="pack-surmesure" class="text-2xl font-extrabold mb-4 text-d-blue border-b pb-2">PACK SUR-MESURE</h4>
+          <ul class="text-gray-700 text-base pack-item">
+            <li>Entreprises, clips documentaires, tourisme...</li>
+            <li>Inspections techniques</li>
+            <li>Vols multiples + montage 4K</li>
+            <li>Durée flexible (selon projet)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="bg-gray-100 p-8 my-12 rounded-xl shadow-lg border border-gray-200 text-center" aria-labelledby="partner-title">
+      <h3 id="partner-title" class="text-3xl font-bold mb-2 text-d-blue">VOTRE PARTENAIRE DE CONFIANCE</h3>
+      <p class="text-xl font-light mb-4 text-d-orange">Intervention dans les <strong>Monts du Lyonnais et alentours</strong></p>
+      <p class="text-sm text-gray-500 mt-4">Matériel : DJI Mini 5 Pro — Qualité 4K professionnelle garantie.</p>
+    </section>
+
+    <!-- Contact form: configured for Formspree (your endpoint) -->
+    <section id="contact" class="my-12" aria-labelledby="contact-title">
+      <h3 id="contact-title" class="text-3xl font-bold text-center mb-6 border-b-2 border-d-sky/50 pb-3">CONTACT & DEVIS</h3>
+
+      <div class="max-w-3xl mx-auto bg-white p-6 rounded-xl shadow-lg">
+        <p class="mb-4 text-gray-700">Remplissez le formulaire ci-dessous pour demander un devis ou poser une question. Réponse sous 48h.</p>
+
+        <!-- Formspree action set to your form -->
+        <form id="contactForm" class="space-y-4" method="POST" action="https://formspree.io/f/xrbowkqw">
+          <!-- Honeypot (anti-spam) -->
+          <div class="sr-only" aria-hidden="true">
+            <label for="hp">Ne remplissez pas ce champ</label>
+            <input id="hp" name="hp" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div>
+            <label for="name" class="block text-sm font-medium text-gray-700">Nom <span class="text-d-orange">*</span></label>
+            <input id="name" name="name" type="text" required minlength="2" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:ring-d-sky focus:border-d-sky p-2" />
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-700">E-mail <span class="text-d-orange">*</span></label>
+            <input id="email" name="email" type="email" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:ring-d-sky focus:border-d-sky p-2" />
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-medium text-gray-700">Téléphone (optionnel)</label>
+            <input id="phone" name="phone" type="tel" pattern="^\+?[0-9\s\-\(\)]{6,}$" placeholder="+33 6 12 34 56 78" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:ring-d-sky focus:border-d-sky p-2" />
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-medium text-gray-700">Message <span class="text-d-orange">*</span></label>
+            <textarea id="message" name="message" rows="5" required minlength="10" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:ring-d-sky focus:border-d-sky p-2"></textarea>
+          </div>
+
+          <div class="flex items-center space-x-4">
+            <button id="submitBtn" type="submit" class="inline-flex items-center px-6 py-2 bg-d-orange text-white font-semibold rounded-md hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-d-sky">
+              Envoyer la demande
+            </button>
+            <div id="formStatus" role="status" aria-live="polite" class="text-sm text-gray-600"></div>
+          </div>
+        </form>
+
+        <p class="mt-4 text-xs text-gray-400">Nous respectons votre vie privée. Vos données sont utilisées uniquement pour répondre à votre demande.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-d-blue text-white p-8 mt-12" role="contentinfo">
+    <div class="container mx-auto text-center">
+      <h3 class="text-4xl font-extrabold mb-4 text-d-orange">RÉSERVEZ VOTRE SESSION DÈS MAINTENANT !</h3>
+      <p class="text-lg mb-8 opacity-80">Contactez-nous pour un devis personnalisé.</p>
+
+      <div class="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:space-x-12 mt-10">
+        <a href="tel:+33647611780" class="flex items-center text-xl font-semibold hover:text-d-orange transition duration-300 group" aria-label="Appeler DRONIMAGINE">
+          <i data-lucide="phone" class="w-6 h-6 mr-3 text-d-orange group-hover:text-white transition duration-300"></i>
+          +33 6 47 61 17 80
+        </a>
+
+        <a href="mailto:dronimagine69@gmail.com" class="flex items-center text-xl font-semibold hover:text-d-orange transition duration-300 group" aria-label="Envoyer un e-mail à DRONIMAGINE">
+          <i data-lucide="mail" class="w-6 h-6 mr-3 text-d-orange group-hover:text-white transition duration-300"></i>
+          dronimagine69@gmail.com
+        </a>
+
+        <a href="https://www.instagram.com/dronimagine69" target="_blank" rel="noopener noreferrer"
+           class="flex items-center text-xl font-semibold hover:text-d-orange transition duration-300 group" aria-label="Visiter Instagram DRONIMAGINE">
+          <i data-lucide="instagram" class="w-6 h-6 mr-3 text-d-orange group-hover:text-white transition duration-300"></i>
+          @dronimagine69
+        </a>
+      </div>
+
+      <p class="mt-8 text-sm opacity-50">&copy; 2025 DRONIMAGINE. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>lucide.createIcons();</script>
+
+  <script>
+    // Minimal UX: show status message when the form is submitted.
+    // Formspree will handle the POST and (by default) redirect on success.
+    const form = document.getElementById('contactForm');
+    const status = document.getElementById('formStatus');
+    form.addEventListener('submit', () => {
+      status.textContent = 'Envoi en cours…';
+    });
+  </script>
+</body>
+</html>
